@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 |  |
 | ------- |
 | [0008-string-to-integer-atoi](https://github.com/jayesh067/DSA_LeetCode/tree/master/0008-string-to-integer-atoi) |
+| [0115-distinct-subsequences](https://github.com/jayesh067/DSA_LeetCode/tree/master/0115-distinct-subsequences) |
 | [0957-minimum-add-to-make-parentheses-valid](https://github.com/jayesh067/DSA_LeetCode/tree/master/0957-minimum-add-to-make-parentheses-valid) |
 | [1188-brace-expansion-ii](https://github.com/jayesh067/DSA_LeetCode/tree/master/1188-brace-expansion-ii) |
 | [1208-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/jayesh067/DSA_LeetCode/tree/master/1208-maximum-nesting-depth-of-two-valid-parentheses-strings) |
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 ## Dynamic Programming
 |  |
 | ------- |
+| [0115-distinct-subsequences](https://github.com/jayesh067/DSA_LeetCode/tree/master/0115-distinct-subsequences) |
 | [0397-integer-replacement](https://github.com/jayesh067/DSA_LeetCode/tree/master/0397-integer-replacement) |
 | [1725-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/jayesh067/DSA_LeetCode/tree/master/1725-number-of-sets-of-k-non-overlapping-line-segments) |
 | [2349-check-if-there-is-a-valid-parentheses-string-path](https://github.com/jayesh067/DSA_LeetCode/tree/master/2349-check-if-there-is-a-valid-parentheses-string-path) |
