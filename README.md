@@ -200,4 +200,8 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 |  |
 | ------- |
 | [3674-count-non-decreasing-subarrays-after-k-operations](https://github.com/jayesh067/DSA_LeetCode/tree/master/3674-count-non-decreasing-subarrays-after-k-operations) |
+## Database
+|  |
+| ------- |
+| [1908-recyclable-and-low-fat-products](https://github.com/jayesh067/DSA_LeetCode/tree/master/1908-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
