@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [3717-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/jayesh067/DSA_LeetCode/tree/master/3717-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3799-unique-3-digit-even-numbers](https://github.com/jayesh067/DSA_LeetCode/tree/master/3799-unique-3-digit-even-numbers) |
 | [3831-find-x-value-of-array-i](https://github.com/jayesh067/DSA_LeetCode/tree/master/3831-find-x-value-of-array-i) |
+| [4314-maximize-meeting-earnings-with-idle-gaps](https://github.com/jayesh067/DSA_LeetCode/tree/master/4314-maximize-meeting-earnings-with-idle-gaps) |
 | [4374-longest-subarray-divisible-by-k-with-at-most-one-negation-i](https://github.com/jayesh067/DSA_LeetCode/tree/master/4374-longest-subarray-divisible-by-k-with-at-most-one-negation-i) |
 ## Hash Table
 |  |
@@ -93,6 +94,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [2559-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/jayesh067/DSA_LeetCode/tree/master/2559-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3717-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/jayesh067/DSA_LeetCode/tree/master/3717-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3831-find-x-value-of-array-i](https://github.com/jayesh067/DSA_LeetCode/tree/master/3831-find-x-value-of-array-i) |
+| [4314-maximize-meeting-earnings-with-idle-gaps](https://github.com/jayesh067/DSA_LeetCode/tree/master/4314-maximize-meeting-earnings-with-idle-gaps) |
 ## Greedy
 |  |
 | ------- |
@@ -117,6 +119,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [1486-find-the-distance-value-between-two-arrays](https://github.com/jayesh067/DSA_LeetCode/tree/master/1486-find-the-distance-value-between-two-arrays) |
 | [1644-maximum-number-of-non-overlapping-substrings](https://github.com/jayesh067/DSA_LeetCode/tree/master/1644-maximum-number-of-non-overlapping-substrings) |
 | [2210-find-target-indices-after-sorting-array](https://github.com/jayesh067/DSA_LeetCode/tree/master/2210-find-target-indices-after-sorting-array) |
+| [4314-maximize-meeting-earnings-with-idle-gaps](https://github.com/jayesh067/DSA_LeetCode/tree/master/4314-maximize-meeting-earnings-with-idle-gaps) |
 ## Simulation
 |  |
 | ------- |
@@ -127,6 +130,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [1486-find-the-distance-value-between-two-arrays](https://github.com/jayesh067/DSA_LeetCode/tree/master/1486-find-the-distance-value-between-two-arrays) |
 | [1776-minimum-operations-to-reduce-x-to-zero](https://github.com/jayesh067/DSA_LeetCode/tree/master/1776-minimum-operations-to-reduce-x-to-zero) |
 | [2210-find-target-indices-after-sorting-array](https://github.com/jayesh067/DSA_LeetCode/tree/master/2210-find-target-indices-after-sorting-array) |
+| [4314-maximize-meeting-earnings-with-idle-gaps](https://github.com/jayesh067/DSA_LeetCode/tree/master/4314-maximize-meeting-earnings-with-idle-gaps) |
 ## Sliding Window
 |  |
 | ------- |
